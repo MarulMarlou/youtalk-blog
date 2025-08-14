@@ -1,0 +1,20 @@
+@import "blocks/header.css";
+@import "blocks/main.css";
+@import "blocks/footer.css";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+p, li, a, button {
+  font-weight: 400;
+}
+
