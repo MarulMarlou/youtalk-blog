@@ -33,8 +33,8 @@ youtalk-blog/
 ## Запуск проекта
 1. Клонировать репозиторий:
    ```bash
-git clone <URL_ВАШЕГО_РЕПОЗИТОРИЯ>
-cd youtalk-blog
+   git clone https://github.com/MarulMarlou/youtalk-blog.git
+   cd youtalk-blog
 ```  
 2. Открыть `index.html` в браузере или запустить Live Server в VS Code.
 
